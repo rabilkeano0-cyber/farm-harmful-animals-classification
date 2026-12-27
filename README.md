@@ -286,7 +286,7 @@ Bagian ini digunakan untuk mencantumkan tautan repositori GitHub dan aplikasi ya
 
 | Keterangan | Link |
 |---|---|
-| GitHub Repository | [MASUKKAN LINK GITHUB DI SINI] |
+| GitHub Repository | https://github.com/rabilkeano0-cyber/farm-harmful-animals-classification.git |
 | Live Application / Deployment | [MASUKKAN LINK DEPLOYMENT DI SINI] |
 | Local Application | `http://localhost:8501` |
 
