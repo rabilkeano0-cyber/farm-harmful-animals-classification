@@ -1,0 +1,6 @@
+label,train,val,test
+Healthy,1630,382,354
+Coccidiosis,1646,318,363
+Salmonella,1712,371,359
+New Castle Disease,409,78,73
+TOTAL,5397,1149,1149

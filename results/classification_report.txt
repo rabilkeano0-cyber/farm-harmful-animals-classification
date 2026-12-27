@@ -1,0 +1,25 @@
+=== MobileNetV2 ===
+                    precision    recall  f1-score   support
+
+           Healthy     0.9657    0.9548    0.9602       354
+       Coccidiosis     0.9889    0.9807    0.9848       363
+        Salmonella     0.9698    0.9833    0.9765       359
+New Castle Disease     0.9333    0.9589    0.9459        73
+
+          accuracy                         0.9721      1149
+         macro avg     0.9644    0.9694    0.9669      1149
+      weighted avg     0.9722    0.9721    0.9722      1149
+
+
+=== ResNet50 ===
+                    precision    recall  f1-score   support
+
+           Healthy     0.9529    0.9718    0.9622       354
+       Coccidiosis     0.9944    0.9697    0.9819       363
+        Salmonella     0.9777    0.9749    0.9763       359
+New Castle Disease     0.9474    0.9863    0.9664        73
+
+          accuracy                         0.9730      1149
+         macro avg     0.9681    0.9757    0.9717      1149
+      weighted avg     0.9734    0.9730    0.9731      1149
+

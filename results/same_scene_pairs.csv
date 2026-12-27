@@ -1,0 +1,104 @@
+image_a,label_a,image_b,label_b,inliers
+pcrsalmo.35.jpg,Salmonella,pcrsalmo.287.jpg,Salmonella,93
+cocci.1886.jpg,Coccidiosis,cocci.75.jpg,Coccidiosis,66
+cocci.1886.jpg,Coccidiosis,cocci.669.jpg,Coccidiosis,66
+cocci.871.jpg,Coccidiosis,cocci.75.jpg,Coccidiosis,66
+cocci.669.jpg,Coccidiosis,cocci.871.jpg,Coccidiosis,64
+pcrsalmo.6.jpg,Salmonella,pcrsalmo.131.jpg,Salmonella,59
+pcrhealthy.77.jpg,Healthy,pcrsalmo.158.jpg,Salmonella,49
+pcrsalmo.158.jpg,Salmonella,pcrhealthy.175.jpg,Healthy,49
+healthy.258.jpg,Healthy,healthy.1411.jpg,Healthy,46
+pcrsalmo.143.jpg,Salmonella,pcrsalmo.54.jpg,Salmonella,44
+pcrncd.69.jpg,New Castle Disease,pcrncd.76.jpg,New Castle Disease,44
+healthy.797.jpg,Healthy,healthy.66.jpg,Healthy,43
+ncd.178.jpg,New Castle Disease,ncd.236.jpg,New Castle Disease,42
+ncd.94.jpg,New Castle Disease,ncd.348.jpg,New Castle Disease,41
+healthy.80.jpg,Healthy,healthy.1362.jpg,Healthy,40
+pcrsalmo.93.jpg,Salmonella,pcrhealthy.38.jpg,Healthy,39
+cocci.252.jpg,Coccidiosis,cocci.1985.jpg,Coccidiosis,39
+healthy.580.jpg,Healthy,healthy.154.jpg,Healthy,37
+pcrsalmo.159.jpg,Salmonella,pcrsalmo.144.jpg,Salmonella,35
+pcrsalmo.14.jpg,Salmonella,pcrhealthy.262.jpg,Healthy,32
+healthy.194.jpg,Healthy,healthy.1771.jpg,Healthy,31
+pcrncd.151.jpg,New Castle Disease,pcrncd.147.jpg,New Castle Disease,31
+pcrncd.127.jpg,New Castle Disease,pcrncd.114.jpg,New Castle Disease,30
+pcrsalmo.245.jpg,Salmonella,pcrsalmo.9.jpg,Salmonella,30
+ncd.275.jpg,New Castle Disease,ncd.288.jpg,New Castle Disease,29
+healthy.1733.jpg,Healthy,healthy.210.jpg,Healthy,28
+pcrncd.79.jpg,New Castle Disease,pcrncd.19.jpg,New Castle Disease,28
+pcrsalmo.233.jpg,Salmonella,pcrsalmo.292.jpg,Salmonella,28
+healthy.17.jpg,Healthy,cocci.593.jpg,Coccidiosis,28
+pcrsalmo.316.jpg,Salmonella,pcrhealthy.295.jpg,Healthy,27
+pcrsalmo.285.jpg,Salmonella,pcrsalmo.17.jpg,Salmonella,27
+pcrcocci.335.jpg,Coccidiosis,pcrcocci.69.jpg,Coccidiosis,27
+pcrsalmo.299.jpg,Salmonella,pcrsalmo.103.jpg,Salmonella,27
+pcrsalmo.347.jpg,Salmonella,pcrsalmo.259.jpg,Salmonella,26
+pcrncd.5.jpg,New Castle Disease,pcrncd.120.jpg,New Castle Disease,26
+pcrsalmo.166.jpg,Salmonella,pcrsalmo.73.jpg,Salmonella,26
+healthy.970.jpg,Healthy,healthy.746.jpg,Healthy,25
+pcrsalmo.212.jpg,Salmonella,pcrhealthy.245.jpg,Healthy,25
+pcrsalmo.347.jpg,Salmonella,pcrsalmo.304.jpg,Salmonella,24
+healthy.1285.jpg,Healthy,healthy.881.jpg,Healthy,24
+healthy.17.jpg,Healthy,cocci.662.jpg,Coccidiosis,24
+salmo.12.jpg,Salmonella,salmo.1662.jpg,Salmonella,24
+pcrsalmo.169.jpg,Salmonella,pcrsalmo.318.jpg,Salmonella,24
+pcrsalmo.203.jpg,Salmonella,pcrsalmo.22.jpg,Salmonella,24
+pcrsalmo.57.jpg,Salmonella,pcrsalmo.77.jpg,Salmonella,23
+ncd.166.jpg,New Castle Disease,ncd.133.jpg,New Castle Disease,23
+cocci.1390.jpg,Coccidiosis,cocci.1916.jpg,Coccidiosis,23
+pcrncd.21.jpg,New Castle Disease,pcrncd.70.jpg,New Castle Disease,22
+salmo.248.jpg,Salmonella,salmo.779.jpg,Salmonella,22
+pcrsalmo.122.jpg,Salmonella,pcrsalmo.187.jpg,Salmonella,22
+ncd.55.jpg,New Castle Disease,ncd.108.jpg,New Castle Disease,22
+pcrncd.174.jpg,New Castle Disease,pcrncd.96.jpg,New Castle Disease,21
+pcrncd.6.jpg,New Castle Disease,pcrncd.22.jpg,New Castle Disease,21
+healthy.581.jpg,Healthy,healthy.1760.jpg,Healthy,20
+healthy.282.jpg,Healthy,healthy.746.jpg,Healthy,20
+pcrncd.39.jpg,New Castle Disease,pcrncd.84.jpg,New Castle Disease,20
+healthy.194.jpg,Healthy,healthy.1279.jpg,Healthy,19
+cocci.1138.jpg,Coccidiosis,cocci.615.jpg,Coccidiosis,19
+healthy.1885.jpg,Healthy,healthy.559.jpg,Healthy,19
+healthy.1225.jpg,Healthy,healthy.746.jpg,Healthy,18
+pcrncd.18.jpg,New Castle Disease,pcrncd.155.jpg,New Castle Disease,18
+pcrsalmo.322.jpg,Salmonella,pcrsalmo.124.jpg,Salmonella,18
+pcrsalmo.293.jpg,Salmonella,pcrsalmo.303.jpg,Salmonella,17
+ncd.305.jpg,New Castle Disease,ncd.81.jpg,New Castle Disease,17
+pcrsalmo.275.jpg,Salmonella,pcrsalmo.47.jpg,Salmonella,17
+healthy.1328.jpg,Healthy,healthy.1279.jpg,Healthy,16
+ncd.75.jpg,New Castle Disease,ncd.157.jpg,New Castle Disease,16
+healthy.1973.jpg,Healthy,healthy.1964.jpg,Healthy,16
+pcrcocci.129.jpg,Coccidiosis,pcrcocci.241.jpg,Coccidiosis,16
+healthy.970.jpg,Healthy,healthy.282.jpg,Healthy,15
+healthy.1734.jpg,Healthy,healthy.593.jpg,Healthy,15
+pcrncd.180.jpg,New Castle Disease,pcrncd.121.jpg,New Castle Disease,15
+pcrncd.94.jpg,New Castle Disease,pcrncd.156.jpg,New Castle Disease,15
+pcrsalmo.223.jpg,Salmonella,pcrsalmo.121.jpg,Salmonella,15
+pcrsalmo.222.jpg,Salmonella,pcrsalmo.281.jpg,Salmonella,15
+healthy.1120.jpg,Healthy,healthy.390.jpg,Healthy,15
+healthy.1108.jpg,Healthy,healthy.282.jpg,Healthy,15
+ncd.108.jpg,New Castle Disease,ncd.282.jpg,New Castle Disease,15
+pcrsalmo.97.jpg,Salmonella,pcrsalmo.214.jpg,Salmonella,15
+pcrsalmo.302.jpg,Salmonella,pcrsalmo.156.jpg,Salmonella,15
+healthy.777.jpg,Healthy,healthy.393.jpg,Healthy,15
+cocci.716.jpg,Coccidiosis,cocci.1868.jpg,Coccidiosis,14
+pcrncd.167.jpg,New Castle Disease,pcrncd.138.jpg,New Castle Disease,14
+pcrhealthy.7.jpg,Healthy,pcrsalmo.47.jpg,Salmonella,14
+cocci.1688.jpg,Coccidiosis,cocci.846.jpg,Coccidiosis,14
+healthy.1328.jpg,Healthy,healthy.194.jpg,Healthy,14
+pcrsalmo.119.jpg,Salmonella,pcrsalmo.203.jpg,Salmonella,14
+pcrsalmo.288.jpg,Salmonella,pcrsalmo.107.jpg,Salmonella,14
+healthy.526.jpg,Healthy,healthy.970.jpg,Healthy,14
+pcrncd.29.jpg,New Castle Disease,pcrncd.109.jpg,New Castle Disease,14
+pcrncd.67.jpg,New Castle Disease,pcrncd.81.jpg,New Castle Disease,14
+healthy.154.jpg,Healthy,healthy.1762.jpg,Healthy,13
+healthy.625.jpg,Healthy,healthy.1311.jpg,Healthy,13
+healthy.1225.jpg,Healthy,healthy.970.jpg,Healthy,13
+healthy.465.jpg,Healthy,healthy.213.jpg,Healthy,12
+cocci.501.jpg,Coccidiosis,cocci.1269.jpg,Coccidiosis,12
+ncd.222.jpg,New Castle Disease,ncd.17.jpg,New Castle Disease,12
+healthy.1032.jpg,Healthy,healthy.1418.jpg,Healthy,12
+pcrsalmo.328.jpg,Salmonella,pcrsalmo.226.jpg,Salmonella,12
+healthy.683.jpg,Healthy,healthy.970.jpg,Healthy,12
+healthy.625.jpg,Healthy,healthy.453.jpg,Healthy,12
+pcrsalmo.138.jpg,Salmonella,pcrsalmo.174.jpg,Salmonella,12
+ncd.136.jpg,New Castle Disease,ncd.34.jpg,New Castle Disease,12

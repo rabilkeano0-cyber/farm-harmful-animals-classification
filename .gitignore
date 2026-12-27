@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+__pypackages__/
+.pdm-python
+.python-version
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Dataset
+datasets/raw/*
+datasets/splits/*
+!datasets/raw/TARUH_ZIP_DI_SINI.txt
+
+# Backup and archives
+*.zip
+*.7z
+*.rar
+
+# Experiment artifacts
+.ipynb_checkpoints/
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
